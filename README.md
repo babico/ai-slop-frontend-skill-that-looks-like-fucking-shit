@@ -1,36 +1,91 @@
 # AI Slop Frontend Skill That Looks Like Fucking Shit
 
-**Stop shipping interfaces that look like AI slop.**
+> Your AI built a dashboard. It has twelve rounded cards, a purple gradient, and absolutely no fucking idea what the user does.
 
-A framework-aware, agent-independent frontend design engineering skill. It helps coding agents choose proven components, create product-specific visual systems, implement accessible interactions, and verify the actual rendered result instead of shipping generic templates.
+Congratulations. You've discovered AI slop.
 
-See [the skill](skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/SKILL.md) for the workflow and [the source catalog](skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/references/sources.md) for upstream resources.
+This skill exists because apparently giving an AI access to every frontend library on Earth still isn't enough to stop it from building the same shitty SaaS landing page.
 
-## Install
-
-Using the [Skills CLI](https://skills.sh/):
+## Install this shit
 
 ```bash
-npx skills add babico/ai-slop-frontend-skill-that-looks-like-fucking-shit --skill ai-slop-frontend-skill-that-looks-like-fucking-shit
+npx skills add babico/ai-slop-frontend-skill-that-looks-like-fucking-shit
 ```
 
-Alternatively clone this repository and copy the entire `skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/` directory into your agent's configured skills directory. See your agent's documentation for discovery and activation.
+Works with agents that support the [Agent Skills format](https://agentskills.io/). If your agent doesn't discover it automatically, clone the repo and copy the [skill directory](skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/) into its configured skills folder. Actual compatibility depends on your agent.
 
-## Use
+## Symptoms of AI frontend disease
 
-Ask your coding agent to use `ai-slop-frontend-skill-that-looks-like-fucking-shit` when building or reviewing a frontend:
+- Purple gradient: check.
+- Rounded rectangle inside a rounded rectangle inside another fucking rounded rectangle: check.
+- Three cards explaining why your groundbreaking revolutionary platform is groundbreaking: check.
+- A chart that goes up because capitalism: check.
+- Every button says "Get Started": check.
+- Mobile layout looks like it fell down the stairs: check.
+- The AI says "fully accessible" after testing absolutely nothing: check.
 
-- "Build a dense infrastructure dashboard using our existing design system."
-- "Redesign this landing page without generic AI gradients or card grids."
-- "Choose accessible components for this command palette and data table."
-- "Audit the UI at desktop and mobile widths; fix design and interaction issues."
+If you recognize your own project, welcome to the club.
 
-The skill is written in the [Agent Skills](https://agentskills.io/) format, with portable Markdown guidance and on-demand references. It does not require a particular model or MCP server.
+## What the fuck does it do?
 
-## Philosophy
+It tells your coding agent to:
 
-Existing stack first. Real workflows before decoration. Accessible primitives before bespoke interaction code. One coherent visual language. Inspect upstream code and licenses before adopting it. Verify the implementation in a browser when available.
+1. Look at your actual project before installing half of npm.
+2. Pick libraries that already solve the problem. You do not need to invent the dropdown again.
+3. Make the interface fit the product, not the AI's favorite template.
+4. Use animations like seasoning, not like the entire fucking meal.
+5. Check keyboard navigation, mobile layouts, loading states, errors, and performance.
+6. Open the actual website and look at it. Revolutionary technology.
+7. Admit when it hasn't tested something instead of announcing that everything is production-ready.
 
-## Credits
+The jokes are in the README. The [actual skill](skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/SKILL.md) is serious, framework-aware, and intentionally boring where it needs to be.
 
-Inspired by Emil Kowalski's UI library selection and design engineering guidance, shadcn/ui, and the wider frontend community. See the source catalog for links. This project is independently authored, not an official integration or endorsement. Third-party components retain their own licenses.
+## Weapons against slop
+
+| Problem | Stuff that already exists |
+|---|---|
+| Basic UI | shadcn/ui, Base UI, Radix |
+| Toasts and interactions | Sonner, cmdk, NumberFlow |
+| Fancy shit | Magic UI, Aceternity, Rare UI, React Bits |
+| AI-native UI | Beautiful UI, AI Elements |
+| Need inspiration instead of another gradient | 21st.dev, BeUI, Origin UI |
+| Did it actually work? | Playwright, accessibility checks, your own fucking eyes |
+
+[Full library catalog and sources](skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/references/sources.md). No, the skill does not install all of these. That would be a different kind of disaster.
+
+## Example prompts
+
+```text
+Use ai-slop-frontend-skill-that-looks-like-fucking-shit.
+Make this dashboard look like a real infrastructure product.
+```
+
+```text
+Fix this landing page. It looks like every other AI-generated
+landing page. Keep the functionality. Lose the bullshit.
+```
+
+```text
+Audit this UI on desktop and mobile. Actually test it.
+Do not tell me it works just because it compiles.
+```
+
+## Under the hood
+
+One SKILL.md, twelve on-demand reference documents, and [eight evaluation scenarios](evals/scenarios.md). Read what you need instead of dumping the entire frontend internet into the context window.
+
+The workflow is framework-aware. It will not force React, Tailwind, or shadcn into your existing project just because the model has a crush on them.
+
+## Credits (people who actually know what they're doing)
+
+Inspired by [Emil Kowalski](https://github.com/emilkowalski/skills), [shadcn](https://ui.shadcn.com/), and the frontend community. [All references and attribution](skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/references/sources.md).
+
+Independent project. No official affiliation. Third-party components keep their own licenses.
+
+## Does it guarantee your frontend won't look like shit?
+
+No. It's a Markdown file, not divine intervention.
+
+But at least now your agent has instructions to stop making the same mistakes.
+
+**Make frontends less fucking shit.**

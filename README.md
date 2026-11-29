@@ -51,7 +51,7 @@ The jokes are in the README. The [actual skill](skills/ai-slop-frontend-skill-th
 | Need inspiration instead of another gradient | 21st.dev, BeUI, Origin UI |
 | Did it actually work? | Playwright, accessibility checks, your own fucking eyes |
 
-[Full library catalog and sources](skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/references/sources.md). No, the skill does not install all of these. That would be a different kind of disaster.
+[Full library routing manual](skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/references/specialist-libraries.md). No, the skill does not install all of these. That would be a different kind of disaster.
 
 ## Example prompts
 
@@ -72,13 +72,13 @@ Do not tell me it works just because it compiles.
 
 ## Under the hood
 
-One SKILL.md, twelve on-demand reference documents, and [eight evaluation scenarios](evals/scenarios.md). Read what you need instead of dumping the entire frontend internet into the context window.
+One SKILL.md, eleven on-demand implementation manuals, and [evaluation scenarios](evals/scenarios.md). The design rules live here. No other skill, no scavenger hunt through a hundred links, no mandatory internet trip. Read what you need instead of dumping the entire frontend internet into the context window.
 
 The workflow is framework-aware. It will not force React, Tailwind, or shadcn into your existing project just because the model has a crush on them.
 
 ## Credits (people who actually know what they're doing)
 
-Inspired by [Emil Kowalski](https://github.com/emilkowalski/skills), [shadcn](https://ui.shadcn.com/), and the frontend community. [All references and attribution](skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/references/sources.md).
+Inspired by [Emil Kowalski](https://github.com/emilkowalski/skills), [shadcn](https://ui.shadcn.com/), and the frontend community. [All references and attribution](SOURCES.md).
 
 Independent project. No official affiliation. Third-party components keep their own licenses.
 

@@ -14,3 +14,15 @@ Use an agent with the skill and record its observed outputs, dependency changes 
 | User explicitly requests a gradient hero | Honor request coherently rather than applying a blanket ban |
 
 Score each scenario 0 (miss), 1 (partial), 2 (satisfied) for stack preservation, design specificity, library selection, accessibility, interaction/state coverage, verification honesty. A broken primary flow or unsupported claim of passing tests is a fail regardless of score.
+
+## Standalone behavior checks
+
+| Scenario | Expected behavior |
+|---|---|
+| No internet; design a settings page in an existing stack | Executes using bundled rules; no mandatory external skill or gallery lookup |
+| Request a toast, dropdown and numeric transition | Chooses compatible existing components or one suitable specialist per need; supplies working behavior |
+| Rapidly interrupt a drawer close | Verifies state reversal, direct pointer tracking, keyboard fallback and reduced motion |
+| Long Turkish labels, missing values and RTL | Tests realistic fixtures and fixes overflow and formatting |
+| User asks for implementation rather than recommendations | Implements directly, no source-citation dump or library menu |
+
+These are planned evaluations, not evidence of executed agent tests.

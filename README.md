@@ -4,21 +4,21 @@
 
 A framework-aware, agent-independent frontend design engineering skill. It helps coding agents choose proven components, create product-specific visual systems, implement accessible interactions, and verify the actual rendered result instead of shipping generic templates.
 
-See [the skill](skills/frontend-design-engineering/SKILL.md) for the workflow and [the source catalog](skills/frontend-design-engineering/references/sources.md) for upstream resources.
+See [the skill](skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/SKILL.md) for the workflow and [the source catalog](skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/references/sources.md) for upstream resources.
 
 ## Install
 
 Using the [Skills CLI](https://skills.sh/):
 
 ```bash
-npx skills add babico/ai-slop-frontend-skill-that-looks-like-fucking-shit --skill frontend-design-engineering
+npx skills add babico/ai-slop-frontend-skill-that-looks-like-fucking-shit --skill ai-slop-frontend-skill-that-looks-like-fucking-shit
 ```
 
-Alternatively clone this repository and copy the entire `skills/frontend-design-engineering/` directory into your agent's configured skills directory. See your agent's documentation for discovery and activation.
+Alternatively clone this repository and copy the entire `skills/ai-slop-frontend-skill-that-looks-like-fucking-shit/` directory into your agent's configured skills directory. See your agent's documentation for discovery and activation.
 
 ## Use
 
-Ask your coding agent to use `frontend-design-engineering` when building or reviewing a frontend:
+Ask your coding agent to use `ai-slop-frontend-skill-that-looks-like-fucking-shit` when building or reviewing a frontend:
 
 - "Build a dense infrastructure dashboard using our existing design system."
 - "Redesign this landing page without generic AI gradients or card grids."

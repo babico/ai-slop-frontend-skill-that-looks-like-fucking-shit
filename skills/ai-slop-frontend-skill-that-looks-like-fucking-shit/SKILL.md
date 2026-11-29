@@ -1,9 +1,9 @@
 ---
-name: frontend-design-engineering
+name: ai-slop-frontend-skill-that-looks-like-fucking-shit
 description: Build, redesign, implement, and audit distinctive, accessible, responsive frontend interfaces. Use for UI components, pages, dashboards, landing pages, design systems, AI chat, frontend styling, motion, and visual or interaction reviews. Avoid generic AI-generated aesthetics, preserve existing technology, choose proven components, and verify rendered behavior.
 ---
 
-# Frontend Design Engineering
+# AI Slop Frontend Skill That Looks Like Fucking Shit
 
 Build interfaces that feel designed for a real product, not generated from a universal template. Aesthetic novelty never outranks usability, accessibility, correctness or the user's explicit requirements.
 

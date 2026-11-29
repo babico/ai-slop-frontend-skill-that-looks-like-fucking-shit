@@ -1,17 +1,39 @@
-# Verification gates
+# Verification and adversarial testing
 
-## Before completion
+## Build and browser protocol
 
-1. Run applicable project lint, typecheck, unit tests and build using the existing package manager. Do not invent commands or ignore failures.
-2. Start the documented app if possible. Capture and inspect actual renders at representative desktop and mobile sizes, in relevant light/dark themes.
-3. Exercise the primary workflow with realistic data. Test loading, empty, error, disabled, long-content and permission states where applicable.
-4. Test keyboard Tab/Shift+Tab, Enter/Space, Escape and focus restoration for overlays; check reduced motion and mobile overflow.
-5. Run [Playwright](https://playwright.dev/) or the project's browser tests; add focused regression tests where justified. Use [axe-core](https://github.com/dequelabs/axe-core) if already available or approved.
-6. Inspect console and network errors relevant to the changed flow. Check dependency diff and license obligations.
-7. Fix regressions and re-run relevant checks. Do not report success for checks that were skipped or failed.
+1. Inspect project scripts and run relevant lint, typecheck, unit tests and build. Never invent success or silence failing commands.
+2. Start actual app with documented setup. Use available browser tooling (Playwright or equivalent). Inspect affected routes on desktop and mobile; themes when supported. Capture screenshots where possible.
+3. Compare actual render to brief, tokens and existing UI. Review hierarchy, spacing, content, overflow, focus and responsive behavior. Fix observed issues and re-render.
+4. Exercise primary action, cancel, retry, empty/error, pending, permissions and relevant data boundaries. Check console/network errors and server-confirmed outcomes.
+5. Test keyboard (Tab, Shift+Tab, Enter, Space, Escape, arrows as appropriate), focus restoration, touch alternatives, reduced motion and rapid repeated input.
+6. Run automated accessibility checks if available/approved. Manual checks still required where possible.
+7. Inspect diff for unrelated changes, dependency/license impact, security and regressions. Re-run affected checks.
 
-When browser access or runtime is unavailable, do the static checks that are possible and explicitly list what remains unverified. Do not claim screenshot review based on code alone.
+## Stress fixtures
 
-## Audit-only requests
+Use local test data or a temporary development fixture, never replace production data. Do not add a permanent public demo toggle unless requested.
 
-Return findings ordered by impact with component/file, evidence, user impact, and a specific fix. Distinguish observed defects from hypotheses. Do not modify code unless requested.
+| Data class | Cases |
+|---|---|
+| Name/label | empty, one character, 100-character string, long unbreakable token |
+| Language | Turkish diacritics, CJK, RTL, emoji, combining marks |
+| Numeric | zero, negative, very large, decimals, null, missing, NaN where possible |
+| Collection | empty, one, many, duplicates, thousands where realistic |
+| Time | missing, invalid, different timezone, boundary dates |
+| Network | slow, offline, failure, retry, stale response, cancellation |
+| Media | broken image, unexpected aspect, long filename |
+| Interaction | double click, rapid toggle, keyboard-only, drag cancel, Escape |
+| Layout | 320px, 390px, 768px, 1440px, 200% zoom, landscape, virtual keyboard |
+| Theme | light/dark, high contrast where supported, reduced motion |
+
+Observe actual failures: clipping, overlap, inaccessible name, hidden action, incorrect formatting, wrong focus, layout jump, stuck pending, duplicate mutation. Fix root cause; avoid indiscriminate overflow hiding or arbitrary truncation.
+
+## Quality gates
+
+Critical: broken task, unsafe destructive action, fake result, blocking keyboard issue, inaccessible critical control, unauthorized data exposure.
+High: severe responsive overflow, focus loss, unreadable contrast, stale or incorrect data, repeated request.
+Medium: inconsistent component state, visual hierarchy, copy, avoidable motion, measurable performance issue.
+Low: minor spacing, aesthetic details, nonblocking polish.
+
+Audit format: severity + file:line or screenshot + observed evidence + specific repair. For motion compare existing and proposed behavior. For implementation report changed files/features, commands run and pass/fail/skip. If browser, dependency installation or real device is unavailable, explicitly state it; static inspection is not a visual test.

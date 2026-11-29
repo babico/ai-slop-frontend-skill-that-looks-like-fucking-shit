@@ -1,4 +1,5 @@
 ---
+license: WTFPL
 name: ai-slop-frontend-skill-that-looks-like-fucking-shit
 description: Build, redesign, implement, and audit product-specific frontend UI. Activate for pages, components, landing pages, dashboards, design systems, AI interfaces, accessibility, responsive layouts, motion, gestures and frontend polish. Includes local library routing, implementation recipes, visual design rules and verification gates.
 ---

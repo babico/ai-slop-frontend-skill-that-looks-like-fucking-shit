@@ -89,3 +89,9 @@ No. It's a Markdown file, not divine intervention.
 But at least now your agent has instructions to stop making the same mistakes.
 
 **Make frontends less fucking shit.**
+
+## License
+
+[WTFPL v2](LICENSE). Do what the fuck you want to.
+
+Third-party code and assets still follow their own licenses.
